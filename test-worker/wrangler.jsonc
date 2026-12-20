@@ -1,0 +1,8 @@
+// A throwaway Worker with a D1 database, to prove that the guard can pause and restore. Delete it after the test.
+{
+  "name": "spending-guard-test",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "d1_databases": [{ "binding": "DB" }]
+}

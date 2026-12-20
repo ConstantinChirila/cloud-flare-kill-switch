@@ -1,0 +1,4 @@
+CF_ACCOUNT_ID=
+CF_API_TOKEN=
+# Optional: a Slack or Discord incoming webhook URL.
+ALERT_WEBHOOK=

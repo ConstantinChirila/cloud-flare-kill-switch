@@ -1,0 +1,13 @@
+{
+  "name": "cloudflare-spending-guard",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "test": "node --test",
+    "check": "BUDGET_USD=0 DRY_RUN=true node --env-file=.dev.vars run.js",
+    "pause-now": "BUDGET_USD=0 DRY_RUN=false node --env-file=.dev.vars run.js",
+    "deploy": "wrangler deploy --secrets-file .dev.vars"
+  },
+  "devDependencies": { "wrangler": "^4.176.0" }
+}
