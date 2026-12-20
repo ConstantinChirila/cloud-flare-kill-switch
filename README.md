@@ -2,6 +2,8 @@
 
 Stops a runaway Cloudflare bill. The goal is "a $100 budget stops at about $150, not at $15,000". It is not exact to the dollar.
 
+> **Not yet tested on a real Cloudflare account.** It has only run against a fake account and Cloudflare's local runtime. Do steps 5 and 6 below before you rely on it.
+
 | What can cost money | What stops it |
 | --- | --- |
 | Workers, Durable Objects | Cloudflare's own [spending limits](https://developers.cloudflare.com/billing/manage/spend-management/) (step 2) |
@@ -151,3 +153,7 @@ Want to stop everything yourself right now? `npm run pause-now`.
 ## Development
 
 `npm test` runs the tests against a fake Cloudflare account.
+
+## License
+
+[MIT](LICENSE)
